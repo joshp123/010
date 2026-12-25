@@ -35,3 +35,7 @@ Code is MIT. Geographic data, weather data and vendored libraries retain their o
 Published on ChatGPT Sites at [010.jjpcodes.com](https://010.jjpcodes.com). Its source identity is retained in `.openai/hosting.json`. The public source repository is [joshp123/010](https://github.com/joshp123/010).
 
 The coordinate-based viewer can be linked from other experiences. This public project contains public city data only.
+
+---
+
+[For AI agents](https://jjpcodes.com/agents/rotterdam-010/)
